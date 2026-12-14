@@ -100,7 +100,7 @@ macOS is not supported. Its libc lacks `pthread_barrier_t` and `pthread_spinlock
 ### Build
 
 ```bash
-git clone https://github.com/josuetorres27/concurrent-systems-lab.git
+git clone https://github.com/josuetorressibaja/concurrent-systems-lab.git
 cd concurrent-systems-lab
 
 make all          # build all 8 binaries
@@ -199,4 +199,4 @@ This project is licensed under the [MIT License](LICENSE).
 
 ---
 
-Created by **Josue Torres Sibaja** · [Portfolio](https://josuetorressibaja.com/) · [LinkedIn](https://www.linkedin.com/in/josue-torres-sibaja/) · [Email](mailto:dev.josue.torres@gmail.com)
+Created by **Josue Torres Sibaja** · [Portfolio](https://josuetorressibaja.com/) · [LinkedIn](https://www.linkedin.com/in/josuetorressibaja/) · [Email](mailto:dev.josue.torres@gmail.com)
